@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;800;900&display=swap" rel="stylesheet">
+
+  <title>Blog preview card</title>
+
+  <style>
+    .attribution {
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: hsl(47, 88%, 63%);
+      font-family: 'Figtree',sans-serif;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      height: 1000px;
+    }
+
+    .card {
+      border: 1px solid black;
+      box-shadow: 8px 8px hsl(0, 0%, 7%);
+      border-radius: 16px;
+      background-color: white;
+      width: 340px;
+      align-items: center;
+      padding: 20px;
+
+    }
+
+    .card img {
+      border-radius: 12px;
+    }
+
+    .learning {
+      display: inline-block;
+      background-color: hsl(47, 88%, 63%);
+      margin: 16px 0px 0px 0px;
+      padding: 6px 10px;
+      font-weight:900;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    .publish_year{
+      margin: 10px 0px;
+      font-weight:500;
+    }
+
+    h3{
+      font-size: 22px;
+      font-weight: 900;
+    }
+
+    .container h3:hover{
+      color: hsl(47, 88%, 63%);
+      cursor: pointer;
+      
+    }
+
+    .desc {
+      color: hsl(0, 0%, 42%);
+      line-height: 24px;
+      font-weight: 500;
+    }
+
+    .author_part {
+      display: flex;
+      align-items: center;
+    }
+
+    .author_image {
+      width: 40px;
+      height: 40px;
+    }
+
+    .author_name {
+      padding-left: 12px;
+    }
+
+    h5{
+      font-weight: 800
+    }
+
+    @media (max-width:400px) {
+      .card{
+        max-width: 300px;
+      }
+      
+      .illustration{
+        width: 300px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <section class="container">
+    <div class="card">
+      <img class="illustration" src="assets/images/illustration-article.svg" alt="Image of illustration">
+      <div class="blog_content">
+        <p class="learning">Learning</p>
+        <p class="publish_year">Published 21 Dec 2023</p>
+        <h3>HTML & CSS foundations</h3>
+        <p class="desc">These languages are the backbone of every website, defining structure, content, and
+          presentation.</p>
+        <div class="author_part">
+          <img class="author_image" src="assets/images/image-avatar.webp" alt="Image icon of author">
+          <h5 class="author_name">Greg Hooper</h5>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+<br>
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
+    Coded by <a href="#">Your Name Here</a>.
+  </div>
+</body>
+
+</html>
